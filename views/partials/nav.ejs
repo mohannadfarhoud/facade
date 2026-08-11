@@ -1,0 +1,15 @@
+<header class="site-header">
+  <a class="logo" href="/">
+    <span class="logo-mark" aria-hidden="true">A</span>
+    <span class="logo-text">ATLAS<span>FACADE</span></span>
+  </a>
+  <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+    <span></span><span></span>
+  </button>
+  <nav class="site-nav">
+    <% nav.forEach(function (item) { %>
+      <a href="<%= item.href %>" class="<%= path === item.href ? 'is-active' : '' %>"><%= item.label %></a>
+    <% }) %>
+    <a class="btn btn-sm" href="/contact">Start a project</a>
+  </nav>
+</header>

@@ -1,0 +1,74 @@
+<%- include("partials/head") %>
+<%- include("partials/nav") %>
+
+<main>
+  <section class="page-hero">
+    <div class="container">
+      <p class="eyebrow">Projects</p>
+      <h1>Selected envelopes.</h1>
+      <p class="lede">A cross-section of towers, cultural buildings, and workplaces where ATLAS engineered the facade from analysis through shop drawings.</p>
+    </div>
+  </section>
+
+  <section class="section container">
+    <div class="filters" role="tablist">
+      <button class="filter is-active" data-filter="all" type="button">All</button>
+      <button class="filter" data-filter="tower" type="button">Towers</button>
+      <button class="filter" data-filter="cultural" type="button">Cultural</button>
+      <button class="filter" data-filter="workplace" type="button">Workplace</button>
+    </div>
+
+    <div class="project-grid">
+      <article class="project-card" data-cat="tower">
+        <img src="https://images.unsplash.com/photo-1479839672679-a46483c0e7c8?auto=format&fit=crop&w=1200&q=80" alt="Harbor Civic Tower" />
+        <div class="project-body">
+          <span>Dubai · 2024</span>
+          <h3>Harbor Civic Tower</h3>
+          <p>62-storey unitized curtain wall with custom sunshade fins and high-wind anchors.</p>
+        </div>
+      </article>
+      <article class="project-card" data-cat="cultural">
+        <img src="https://images.unsplash.com/photo-1464146072230-91cabc968266?auto=format&fit=crop&w=1200&q=80" alt="North Gallery" />
+        <div class="project-body">
+          <span>Abu Dhabi · 2023</span>
+          <h3>North Gallery</h3>
+          <p>Stone rainscreen and structural glass lantern engineered for desert thermal swing.</p>
+        </div>
+      </article>
+      <article class="project-card" data-cat="workplace">
+        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80" alt="Meridian Campus" />
+        <div class="project-body">
+          <span>Riyadh · 2023</span>
+          <h3>Meridian Campus</h3>
+          <p>Stick curtain wall, atrium skylight, and brise-soleil coordinated in BIM.</p>
+        </div>
+      </article>
+      <article class="project-card" data-cat="tower">
+        <img src="https://images.unsplash.com/photo-1486325212027-8081e485255e?auto=format&fit=crop&w=1200&q=80" alt="West Quay Residences" />
+        <div class="project-body">
+          <span>Doha · 2022</span>
+          <h3>West Quay Residences</h3>
+          <p>Hybrid unitized wall with operable vents and blast-resistant glazing at podium.</p>
+        </div>
+      </article>
+      <article class="project-card" data-cat="workplace">
+        <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=80" alt="Atlas HQ lobby" />
+        <div class="project-body">
+          <span>London · 2022</span>
+          <h3>Canal House</h3>
+          <p>Point-fixed glass lobby and reconstituted stone cladding on a listed-adjacent site.</p>
+        </div>
+      </article>
+      <article class="project-card" data-cat="cultural">
+        <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a0?auto=format&fit=crop&w=1200&q=80" alt="Coastal pavilion" />
+        <div class="project-body">
+          <span>Muscat · 2021</span>
+          <h3>Coastal Pavilion</h3>
+          <p>Perforated metal rainscreen and cable-stayed glass wall facing the gulf.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+</main>
+
+<%- include("partials/footer") %>

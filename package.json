@@ -1,0 +1,26 @@
+{
+  "name": "atlas-facade-engineering",
+  "version": "1.0.0",
+  "description": "ATLAS Facade Engineering — professional website for curtain wall, cladding, and building envelope services.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "facade",
+    "curtain-wall",
+    "engineering",
+    "express"
+  ],
+  "author": "ATLAS Facade Engineering",
+  "license": "MIT",
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0"
+  }
+}

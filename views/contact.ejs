@@ -1,0 +1,76 @@
+<%- include("partials/head") %>
+<%- include("partials/nav") %>
+
+<main>
+  <section class="page-hero">
+    <div class="container">
+      <p class="eyebrow">Contact</p>
+      <h1>Tell us about the envelope.</h1>
+      <p class="lede">Share drawings, a brief, or a question. An engineer will respond within two business days.</p>
+    </div>
+  </section>
+
+  <section class="section container contact-layout">
+    <aside class="contact-aside">
+      <h2>Studio</h2>
+      <p>12 Engineering Plaza<br />Dubai, UAE</p>
+      <p><a href="mailto:hello@atlasfacade.com">hello@atlasfacade.com</a><br />+971 4 000 0000</p>
+      <p class="muted">Typical response: 1–2 business days.<br />Urgent site issues: mark the subject line.</p>
+    </aside>
+
+    <div class="contact-form-wrap">
+      <% if (typeof sent !== "undefined" && sent) { %>
+        <div class="alert success" role="status">
+          Inquiry received. We will be in touch shortly.
+        </div>
+      <% } %>
+      <% if (typeof errors !== "undefined" && errors.length) { %>
+        <div class="alert error" role="alert">
+          <%= errors.join(" ") %>
+        </div>
+      <% } %>
+
+      <form class="contact-form" method="post" action="/contact" novalidate>
+        <div class="form-row">
+          <label>
+            Name
+            <input type="text" name="name" required minlength="2" value="<%= typeof form !== 'undefined' ? form.name || '' : '' %>" />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" required value="<%= typeof form !== 'undefined' ? form.email || '' : '' %>" />
+          </label>
+        </div>
+        <div class="form-row">
+          <label>
+            Company
+            <input type="text" name="company" value="<%= typeof form !== 'undefined' ? form.company || '' : '' %>" />
+          </label>
+          <label>
+            Phone
+            <input type="tel" name="phone" value="<%= typeof form !== 'undefined' ? form.phone || '' : '' %>" />
+          </label>
+        </div>
+        <label>
+          Service
+          <select name="service">
+            <option value="">Select one</option>
+            <option>Curtain wall engineering</option>
+            <option>Cladding & rainscreen</option>
+            <option>Structural glass</option>
+            <option>Delegated design / shop drawings</option>
+            <option>Third-party review</option>
+            <option>Other</option>
+          </select>
+        </label>
+        <label>
+          Project notes
+          <textarea name="message" rows="6" required minlength="10" placeholder="Location, building type, stage, and what you need from us."><%= typeof form !== 'undefined' ? form.message || '' : '' %></textarea>
+        </label>
+        <button class="btn" type="submit">Send inquiry</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<%- include("partials/footer") %>
